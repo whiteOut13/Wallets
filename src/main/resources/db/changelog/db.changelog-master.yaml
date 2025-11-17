@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/1-create-tables.yaml
+  - include:
+      file: db/changelog/changes/2-create-index-for-wallet-id.yaml

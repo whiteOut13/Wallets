@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2
+      author: i
+      changes:
+        - createIndex:
+            tableName: wallet
+            indexName: inx_wallet_wallet_id
+            unique: false
+            columns:
+              - column:
+                  name: wallet_id
